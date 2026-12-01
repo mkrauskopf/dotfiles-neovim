@@ -158,6 +158,7 @@ nmap("<leader>tc", ":tabclose<CR>", { desc = "Tab: close current" })
 -- Switch back from the terminal naturally.
 vim.keymap.set("t", "<C-w><C-p>", "<C-\\><C-n><C-w><C-p>")
 vim.keymap.set("t", "<C-w><C-w>", "<C-\\><C-n><C-w><C-w>")
+vim.keymap.set("t", "<C-w><C-o>", "<C-\\><C-n><C-w><C-o>")
 vim.keymap.set("t", "<C-w><C-h>", "<C-\\><C-n><C-w><C-h>")
 vim.keymap.set("t", "<C-w><C-j>", "<C-\\><C-n><C-w><C-j>")
 vim.keymap.set("t", "<C-w><C-k>", "<C-\\><C-n><C-w><C-k>")
