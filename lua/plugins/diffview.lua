@@ -38,9 +38,9 @@ return {
     {
       "<leader>gdb",
       function()
-        diffview_open("origin/master..HEAD")
+        diffview_open("origin/main...HEAD")
       end,
-      desc = "Git diff: current branch vs origin/master",
+      desc = "Git diff: current branch vs merge-base with origin/main",
     },
     {
       "<leader>gdh",
