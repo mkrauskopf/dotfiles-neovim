@@ -19,13 +19,13 @@ return {
 
   keys = function()
     return {
-      { "<leader>fU", vim.lsp.buf.references, desc = "Show usages" },
+      { "<leader>fU", vim.lsp.buf.references, desc = "Find usages" },
       {
         "<leader>fu",
         function()
           require("telescope.builtin").lsp_references()
         end,
-        desc = "Show usages (Telescope)",
+        desc = "Find usages (Telescope)",
       },
       {
         "<leader>fs",
