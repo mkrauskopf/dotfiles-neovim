@@ -41,10 +41,13 @@ return {
       require("nvim-treesitter").install(to_install)
     end
 
+    -- Use JSON grammar also for JSONL.
+    vim.treesitter.language.register("json", "jsonl")
+
     -- nvim-treesitter no longer calls vim.treesitter.start() automatically.
     -- Enable highlighting for every filetype we install a parser for.
     vim.api.nvim_create_autocmd("FileType", {
-      pattern = wanted,
+      pattern = { "jsonl", unpack(wanted) },
       callback = function()
         pcall(vim.treesitter.start)
       end,
