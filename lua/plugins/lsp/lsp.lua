@@ -27,6 +27,20 @@ return {
         end,
         desc = "Show usages (Telescope)",
       },
+      {
+        "<leader>fs",
+        function()
+          require("telescope.builtin").lsp_dynamic_workspace_symbols()
+        end,
+        desc = "Find symbol in workspace",
+      },
+      {
+        "<leader>fS",
+        function()
+          require("telescope.builtin").lsp_document_symbols()
+        end,
+        desc = "Find symbol in file",
+      },
       { "<leader>rn", vim.lsp.buf.rename, desc = "Rename refactoring" },
       { "<leader>ca", vim.lsp.buf.code_action, desc = "Show code actions" },
     }
