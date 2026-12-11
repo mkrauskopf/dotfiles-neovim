@@ -35,5 +35,5 @@ vim.api.nvim_create_user_command("CopyRelPathLine", function()
 end, { desc = "Copy the current buffer's relative path with line number to the OS clipboard" })
 
 vim.api.nvim_create_user_command("CopyMessages", function()
-  vim.fn.setreg("+", vim.fn.execute("messages"))
+  vim.fn.setreg("+", vim.trim(vim.fn.execute("messages")))
 end, { desc = "Copy :messages output to the OS clipboard" })
